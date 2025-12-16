@@ -70,6 +70,19 @@ This project is intended for educational  purposes, focusing on understanding ne
 
 Core components including tensor operations, forward propagation, backward propagation, and training are fully implemented and functional.
 
+## Resources 
+
+- https://machinelearningmastery.com/introduction-to-backpropagation-algorithm/  
+- https://towardsdatascience.com/weight-initialization-techniques-in-neural-networks-26c649eb3b78  
+- https://www.deeplearning.ai/ai-notes/forward-and-backward-propagation/
+- A lot of videos from youtube.To Get deeper appraoch.
+- Most videos from CampusX
+- Forward Propagation explanation by CampusX: https://www.youtube.com/watch?v=7MuiScUkboE 
+- Weight Initialization Techniques (He & Xavier) by CampusX: https://www.youtube.com/watch?v=2MSY0HwH5Ss 
+- Activation Functions (ReLU, Sigmoid, Tanh) by CampusX: https://www.youtube.com/watch?v=7LcUkgzx3AY 
+- Backpropagation Part 1 (The What?) by CampusX: https://www.youtube.com/watch?v=6M1wWQmcUjQ
+- Backpropagation Part 2 (The How) by CampusX: https://www.youtube.com/watch?v=ma6hWrU-LaI 
+
 ## Note
 
 Feel Free to fork it or change it however you like. Also Kindly star The repositery if you like it.
