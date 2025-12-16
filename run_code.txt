@@ -1,0 +1,1 @@
+ g++ ANN/forward_pass.cpp ANN/gradients/Gradients.cpp Core-Foundations/TensorClass/neuroBlock.cpp Core-Foundations/Activation_Functions/AcFn.cpp  ANN/loss_fns/Losses.cpp -o run_code
